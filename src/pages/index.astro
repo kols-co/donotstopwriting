@@ -24,9 +24,13 @@ import DonateButton from '../components/DonateButton';
 		</div>
 	</header>
 
-	<!-- Sticky Theme Toggle -->
-	<div class="fixed top-6 right-8 md:right-12 z-[100] flex items-center gap-1 h-12">
+	<!-- Sticky Donation Button -->
+	<div class="fixed top-6 left-8 md:left-12 z-[100] flex items-center h-12">
 		<DonateButton client:load />
+	</div>
+
+	<!-- Sticky Theme Toggle -->
+	<div class="fixed top-6 right-8 md:right-12 z-[100] flex items-center h-12">
 		<ThemeToggle client:load />
 	</div>
 
