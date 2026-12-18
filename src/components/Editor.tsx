@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { X, Maximize, Minimize, AlertTriangle, ChevronDown, Info, Dumbbell } from 'lucide-react';
 import ThemeToggle from './ThemeToggle';
+import DonateButton from './DonateButton';
 
 interface EditorProps {
   goalTime: number; // in minutes
@@ -563,6 +564,7 @@ const Editor: React.FC<EditorProps> = ({ goalTime: initialGoalTime, goalWords: i
               )}
             </div>
           )}
+          {(!hasStarted || status !== 'writing') && <DonateButton />}
           <ThemeToggle />
           <button 
             onClick={toggleFullscreen}
