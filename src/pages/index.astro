@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import Home from '../components/Home';
 import ThemeToggle from '../components/ThemeToggle';
+import DonateButton from '../components/DonateButton';
 ---
 
 <Layout 
@@ -24,7 +25,8 @@ import ThemeToggle from '../components/ThemeToggle';
 	</header>
 
 	<!-- Sticky Theme Toggle -->
-	<div class="fixed top-6 right-8 md:right-12 z-[100] flex items-center h-12">
+	<div class="fixed top-6 right-8 md:right-12 z-[100] flex items-center gap-1 h-12">
+		<DonateButton client:load />
 		<ThemeToggle client:load />
 	</div>
 
